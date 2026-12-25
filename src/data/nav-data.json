@@ -166,6 +166,12 @@
         "icon": "/icons/1ms_run.ico",
         "link": "https://1ms.run/",
         "desc": "国内专线拉取镜像！国内专业的镜像仓库解决方案商，简单配置即可享受极速下载，提升容器部署效率。"
+      },
+      {
+        "name": "1-sms",
+        "icon": "/icons/1_sms_com.ico",
+        "link": "https://1-sms.com/",
+        "desc": "One SMS是专业在线接码平台，提供短信验证码接收、虚拟号码、号码租用、接码API与控制台服务，支持Telegram、ChatGPT、Claude AI、TikTok等热门服务。"
       }
     ]
   },
